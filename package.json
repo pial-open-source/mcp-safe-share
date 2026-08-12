@@ -4,7 +4,7 @@
   "description": "Generate redacted, shareable diagnostics for MCP configurations without starting any servers.",
   "type": "module",
   "bin": {
-    "mcp-safe-share": "./src/cli.js"
+    "mcp-safe-share": "src/cli.js"
   },
   "scripts": {
     "test": "node --test",
