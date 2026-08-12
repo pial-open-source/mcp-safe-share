@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a parsing, redaction, or diagnostic problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Never paste a real credential or an unreviewed MCP configuration. Use synthetic values and anonymized paths.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the observed and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal synthetic fixture
+      description: Provide the smallest configuration that reproduces the problem, using fake credentials only.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: MCP Safe Share version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version and operating system
+      placeholder: Node 22 on macOS 15
+    validations:
+      required: true

@@ -1,0 +1,41 @@
+{
+  "name": "mcp-safe-share",
+  "version": "0.1.0",
+  "description": "Generate redacted, shareable diagnostics for MCP configurations without starting any servers.",
+  "type": "module",
+  "bin": {
+    "mcp-safe-share": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/core.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "codex-cli",
+    "opencode",
+    "cursor",
+    "security",
+    "diagnostics"
+  ],
+  "license": "MIT",
+  "author": "pial-open-source",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pial-open-source/mcp-safe-share.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pial-open-source/mcp-safe-share/issues"
+  },
+  "homepage": "https://github.com/pial-open-source/mcp-safe-share#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
